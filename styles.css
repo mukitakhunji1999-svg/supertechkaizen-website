@@ -46,7 +46,12 @@
 /* --- Reset & Base --- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; font-size: 16px; }
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  overflow-x: hidden;
+  max-width: 100%;
+}
 
 body {
   font-family: var(--font-primary);
@@ -54,6 +59,7 @@ body {
   background: var(--white);
   line-height: 1.65;
   overflow-x: hidden;
+  width: 100%;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -2096,10 +2102,30 @@ button { cursor: pointer; border: none; outline: none; font-family: inherit; }
 @media (max-width: 900px) {
   :root { --section-pad: 72px 0; }
 
+  .navbar-inner,
+  .navbar.scrolled .navbar-inner { padding: 8px 18px; gap: 12px; }
+  .nav-logo { min-width: 0; flex: 1; flex-shrink: 1; gap: 10px; }
+  .nav-logo-text { min-width: 0; }
+  .nav-logo img { height: 64px; }
+  .navbar.scrolled .nav-logo img { height: 56px; }
+
   .nav-links { display: none; }
-  .nav-cta .btn { display: none; }
-  .hamburger { display: flex; }
+  .nav-cta { display: none; }
+  .hamburger { display: flex; flex-shrink: 0; }
   .mobile-nav { display: flex; }
+
+  .about-section,
+  .why-section,
+  .brands-section,
+  .products-section,
+  .catalogues-section,
+  .contact-section,
+  .location-section { overflow-x: hidden; }
+
+  .reveal-left,
+  .reveal-right { transform: translateY(24px); }
+  .reveal-left.revealed,
+  .reveal-right.revealed { transform: translateY(0); }
 
   .about-grid { grid-template-columns: 1fr; gap: 48px; }
   .about-image-stack { height: 360px; }
@@ -2113,6 +2139,7 @@ button { cursor: pointer; border: none; outline: none; font-family: inherit; }
   .stat-item:nth-child(2)::after { display: none; }
 
   .why-grid { grid-template-columns: 1fr; gap: 48px; }
+  .why-certbadge { left: 12px; bottom: -16px; padding: 16px 20px; }
 
   .contact-grid { grid-template-columns: 1fr; gap: 40px; }
   .form-row { grid-template-columns: 1fr; }
@@ -2127,6 +2154,22 @@ button { cursor: pointer; border: none; outline: none; font-family: inherit; }
 }
 
 @media (max-width: 600px) {
+  .navbar-inner,
+  .navbar.scrolled .navbar-inner { padding: 8px 14px; gap: 8px; }
+  .nav-logo { gap: 10px; }
+  .nav-logo img { height: 52px; }
+  .navbar.scrolled .nav-logo img { height: 46px; }
+  .nav-logo-text .brand-name { font-size: 0.92rem; }
+  .nav-logo-text .brand-line2 { font-size: 0.56rem; letter-spacing: 0.03em; }
+  .nav-logo-text .brand-tagline { font-size: 0.52rem; letter-spacing: 0.04em; }
+
+  .hero-content { padding: 108px 18px 64px; }
+  .hero-actions { gap: 12px; }
+  .hero-actions .btn { width: 100%; justify-content: center; }
+
+  .why-main-img { height: 340px; }
+  .why-certbadge { left: 8px; bottom: -14px; padding: 14px 16px; }
+
   .products-grid { grid-template-columns: 1fr; }
   .catalogues-grid { grid-template-columns: 1fr; }
   .spec-modal-body { padding: 22px 18px; }
