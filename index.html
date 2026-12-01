@@ -32,6 +32,7 @@
       <li><a href="#home" class="active">Home</a></li>
       <li><a href="#about">About Us</a></li>
       <li><a href="#products">Products</a></li>
+      <li><a href="#catalogues">Catalogues</a></li>
       <li><a href="#brands">Brands</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -56,6 +57,7 @@
   <a href="#home">Home</a>
   <a href="#about">About Us</a>
   <a href="#products">Products</a>
+  <a href="#catalogues">Catalogues</a>
   <a href="#brands">Brands</a>
   <a href="#contact">Contact</a>
   <div class="mobile-cta">
@@ -189,120 +191,384 @@
     <div class="product-tabs" id="product-tabs" role="tablist">
       <button class="product-tab active" data-filter="all" role="tab" aria-selected="true" id="tab-all">All Products</button>
       <button class="product-tab" data-filter="pumps" role="tab" id="tab-pumps">Pumps</button>
+      <button class="product-tab" data-filter="spares" role="tab" id="tab-spares">Motors &amp; Spare Parts</button>
       <button class="product-tab" data-filter="valves" role="tab" id="tab-valves">Valves &amp; Fittings</button>
       <button class="product-tab" data-filter="panels" role="tab" id="tab-panels">Control Panels</button>
       <button class="product-tab" data-filter="pipes" role="tab" id="tab-pipes">Pipes &amp; Cables</button>
       <button class="product-tab" data-filter="solar" role="tab" id="tab-solar">Solar Systems</button>
+      <button class="product-tab" data-filter="drawings" role="tab" id="tab-drawings">Technical Drawings</button>
     </div>
+    <p class="products-tab-note" id="products-tab-note"></p>
     <div class="products-grid" id="products-grid" role="list">
       <!-- PUMPS -->
-      <article class="product-card visible" data-category="pumps" role="listitem">
+      <article class="product-card visible" data-category="pumps" data-spec-id="submersible-pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Submersible Pumps.jpeg" alt="Submersible Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Submersible Pumps</h3><p class="product-card-desc">High-efficiency submersible pumps for water wells, drainage and wastewater management.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Submersible Pumps</h3>
+          <p class="product-card-desc">High-efficiency submersible pumps for water wells, drainage and wastewater management.</p>
+          <div class="product-card-specs">IP68 · 50/60 Hz · 3"–10" Motors</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/supertech-export-catalogue-5060hz-motor.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Motor &amp; Pumpset Catalogue">PDF</a>
+          </div>
+        </div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Centrifugal Pumps.jpeg" alt="Centrifugal Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Centrifugal Pumps</h3><p class="product-card-desc">Industrial-grade centrifugal pumps for high-flow water supply and process applications.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Centrifugal Pumps</h3><p class="product-card-desc">Industrial-grade centrifugal pumps for high-flow water supply and process applications.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
-      <article class="product-card visible" data-category="pumps" role="listitem">
+      <article class="product-card visible" data-category="pumps" data-spec-id="borewell-submersible" role="listitem">
         <div class="product-card-image"><img src="productimages/Borewell Submersible Pumps.jpeg" alt="Borewell Submersible Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Borewell Submersible</h3><p class="product-card-desc">Precision-engineered borewell pumps for deep-water extraction in arid GCC conditions.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Borewell Submersible</h3>
+          <p class="product-card-desc">Precision-engineered V3–V8 borewell pumps for deep-water extraction in arid GCC conditions.</p>
+          <div class="product-card-specs">0.37–75 kW · Up to 350 m Depth</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/supertech-export-catalogue-5060hz-motor.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download 50/60 Hz Motor Catalogue">PDF</a>
+          </div>
+        </div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Fire fighting Pumps.jpeg" alt="Fire Fighting Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Fire Fighting Pumps</h3><p class="product-card-desc">NFPA-compliant fire fighting pump systems for commercial and industrial safety installations.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Fire Fighting Pumps</h3><p class="product-card-desc">NFPA-compliant fire fighting pump systems for commercial and industrial safety installations.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Pressure Booster Pumps.jpeg" alt="Pressure Booster Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Pressure Booster Pumps</h3><p class="product-card-desc">Automated pressure booster systems maintaining consistent water pressure for buildings.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Pressure Booster Pumps</h3><p class="product-card-desc">Automated pressure booster systems maintaining consistent water pressure for buildings.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Monoblock Pumps.jpeg" alt="Monoblock Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Monoblock Pumps</h3><p class="product-card-desc">Single-unit monoblock pumps for agricultural and light industrial water supply applications.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Monoblock Pumps</h3><p class="product-card-desc">Single-unit monoblock pumps for agricultural and light industrial water supply applications.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Horizontal Pumps.jpeg" alt="Horizontal Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Horizontal Pumps</h3><p class="product-card-desc">Heavy-duty horizontal end-suction pumps for industrial process and cooling applications.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Horizontal Pumps</h3><p class="product-card-desc">Heavy-duty horizontal end-suction pumps for industrial process and cooling applications.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Vertical Pumps.jpeg" alt="Vertical Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Vertical Turbine Pumps</h3><p class="product-card-desc">Multistage vertical pumps for high-head applications in water treatment and irrigation.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Vertical Turbine Pumps</h3><p class="product-card-desc">Multistage vertical pumps for high-head applications in water treatment and irrigation.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Self Priming Pumps.jpeg" alt="Self Priming Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Self-Priming Pumps</h3><p class="product-card-desc">Self-priming centrifugal pumps ideal for air-entrained fluid handling applications.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Self-Priming Pumps</h3><p class="product-card-desc">Self-priming centrifugal pumps ideal for air-entrained fluid handling applications.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Stainless Steel Pumps.jpeg" alt="Stainless Steel Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Stainless Steel Pumps</h3><p class="product-card-desc">Corrosion-resistant SS pumps for food processing, pharmaceuticals and chemical industries.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Stainless Steel Pumps</h3><p class="product-card-desc">Corrosion-resistant SS pumps for food processing, pharmaceuticals and chemical industries.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Slurry Pumps.jpeg" alt="Slurry Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Slurry &amp; Sewage Pumps</h3><p class="product-card-desc">Heavy-duty slurry and sewage pumps for mining, construction and wastewater treatment.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Slurry &amp; Sewage Pumps</h3><p class="product-card-desc">Heavy-duty slurry and sewage pumps for mining, construction and wastewater treatment.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Openwell Submersible Pumps.jpeg" alt="Openwell Submersible Pumps" loading="lazy"/><span class="product-card-tag">Pumps</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Openwell Submersible</h3><p class="product-card-desc">High-capacity openwell submersible pumps for agricultural irrigation and dewatering.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Openwell Submersible</h3><p class="product-card-desc">High-capacity openwell submersible pumps for agricultural irrigation and dewatering.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
+      </article>
+      <!-- MOTORS & SPARE PARTS (Featured in All + Motors & Spare Parts Tab) -->
+      <article class="product-card visible" data-category="spares" data-spec-id="submersible-motors" role="listitem">
+        <div class="product-card-image contain drawing-bg"><img src="productimages/drawings/v4-borewell-submersible.png" alt="Submersible Motors 3 to 10 inch" loading="lazy"/><span class="product-card-tag">Motors</span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Submersible Motors (3"&ndash;10")</h3>
+          <p class="product-card-desc">Oil &amp; water lubricated rewindable motors engineered to NEMA coupling standards for 50/60 Hz.</p>
+          <div class="product-card-specs">0.25–150 kW · IP68 · SS304 / SS431</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/supertech-export-catalogue-5060hz-motor.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download 50/60 Hz Motor Catalogue">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card visible" data-category="spares" data-spec-id="spares-impellers" role="listitem">
+        <div class="product-card-image contain"><img src="productimages/spare-parts/IMPELLERS.png" alt="Impellers, Diffusers and Pump Bowls" loading="lazy"/><span class="product-card-tag">Spare Parts</span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Impellers, Diffusers &amp; Bowls</h3>
+          <p class="product-card-desc">Precision-balanced impellers, diffusers, V4/V6 housings, NRVs and SP-4/5/8.5 pump bowls.</p>
+          <div class="product-card-specs">V4 · V6 · SP-4 / SP-5 / SP-8.5</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/supertech-export-catalogue-5060hz-motor.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Parts Catalogue">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card visible" data-category="spares" data-spec-id="spares-seals" role="listitem">
+        <div class="product-card-image contain"><img src="productimages/spare-parts/MECHANICAL SEAL - OIL SEAL.png" alt="Mechanical Seals, Carbon Bearings and Bushes" loading="lazy"/><span class="product-card-tag">Spare Parts</span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Seals, Bearings &amp; Bushes</h3>
+          <p class="product-card-desc">Ceramic-carbon mechanical seals, oil seals, carbon thrust bearings, brass T-bushes &amp; rubber bushes.</p>
+          <div class="product-card-specs">Ceramic/Carbon · NBR · LTB-4 Brass</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/supertech-export-catalogue-5060hz-motor.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Parts Catalogue">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card visible" data-category="spares" data-spec-id="spares-couplings" role="listitem">
+        <div class="product-card-image contain"><img src="productimages/spare-parts/COUPLING.png" alt="Couplings, Flanges, Collets and Winding Wire" loading="lazy"/><span class="product-card-tag">Spare Parts</span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Couplings, Hardware &amp; Wire</h3>
+          <p class="product-card-desc">V4/V6 splined couplings, intermediate pieces, SS round bars, strainers, collets &amp; winding wire.</p>
+          <div class="product-card-specs">NEMA Spline · SS420/431 · Polywrapped</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/supertech-export-catalogue-5060hz-motor.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Motor Winding Catalogue">PDF</a>
+          </div>
+        </div>
       </article>
       <!-- VALVES -->
-      <article class="product-card visible" data-category="valves" role="listitem">
+      <article class="product-card visible" data-category="valves" data-spec-id="ball-valves" role="listitem">
         <div class="product-card-image"><img src="productimages/Valves/Ball Valves.jpeg" alt="Ball Valves" loading="lazy"/><span class="product-card-tag">Valves</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Ball Valves</h3><p class="product-card-desc">Full-bore and reduced-bore ball valves in SS, PVC and carbon steel for all pressure ratings.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Ball Valves</h3>
+          <p class="product-card-desc">2-piece &amp; 3-piece LBV Series ball valves in CI, WCB &amp; CF8/CF8M stainless steel with PTFE seats.</p>
+          <div class="product-card-specs">Class #150/#300/#800 · DN15–DN200</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/ball-valves.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Ball Valves Datasheet">PDF</a>
+          </div>
+        </div>
       </article>
-      <article class="product-card visible" data-category="valves" role="listitem">
+      <article class="product-card visible" data-category="valves" data-spec-id="butterfly-valves" role="listitem">
         <div class="product-card-image"><img src="productimages/Valves/Butterfly valves.jpeg" alt="Butterfly Valves" loading="lazy"/><span class="product-card-tag">Valves</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Butterfly Valves</h3><p class="product-card-desc">Wafer and lug butterfly valves with pneumatic and manual actuation for large pipelines.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Butterfly Valves</h3>
+          <p class="product-card-desc">LBF Series wafer butterfly valves with triple stem seal, CED coating, EPDM/Viton liner &amp; ISO 5211 pad.</p>
+          <div class="product-card-specs">PN10 / PN16 · DN40–DN300 · 110°C</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/butterfly-valve.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Butterfly Valve Datasheet">PDF</a>
+          </div>
+        </div>
       </article>
-      <article class="product-card visible" data-category="valves" role="listitem">
+      <article class="product-card visible" data-category="valves" data-spec-id="gate-valves" role="listitem">
         <div class="product-card-image"><img src="productimages/Valves/Gate Valves.jpeg" alt="Gate Valves" loading="lazy"/><span class="product-card-tag">Valves</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Gate Valves</h3><p class="product-card-desc">Rising and non-rising stem gate valves for flow shut-off in water distribution systems.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Gate, Globe &amp; Check Valves</h3>
+          <p class="product-card-desc">Metal-seated LGT Gate, LGL Globe &amp; LCV Swing Check valves in WCB, CF8 &amp; CF8M (API 600 / 623 / 6D).</p>
+          <div class="product-card-specs">Class #150 · 2"–12" (DN50–DN300)</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/gate-valve.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download GGC Valves Datasheet">PDF</a>
+          </div>
+        </div>
       </article>
       <article class="product-card visible" data-category="valves" role="listitem">
         <div class="product-card-image"><img src="productimages/Valves/Pneumatic valve.jpeg" alt="Pneumatic Valves" loading="lazy"/><span class="product-card-tag">Valves</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Pneumatic Valves</h3><p class="product-card-desc">Automated pneumatic actuated valves for precision flow control in process industries.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Pneumatic Valves</h3><p class="product-card-desc">Automated pneumatic actuated valves for precision flow control in process industries.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <!-- PANELS -->
-      <article class="product-card visible" data-category="panels" role="listitem">
+      <article class="product-card visible" data-category="panels" data-spec-id="mcc-panels" role="listitem">
         <div class="product-card-image"><img src="productimages/PANELS/MCC panels.jpeg" alt="MCC Panels" loading="lazy"/><span class="product-card-tag">Panels</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">MCC Panels</h3><p class="product-card-desc">Motor Control Centers for industrial pump stations, HVAC and motor control applications.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">MCC &amp; Starter Panels</h3>
+          <p class="product-card-desc">DOL, Star-Delta, Auto-Transformer (ATS) &amp; LT Feeder Pillar control panels with Schneider/ABB/Siemens switchgear.</p>
+          <div class="product-card-specs">0.5–445 kW · IP42–IP66 · 50/60 Hz</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/panel-board-brochure.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Panel Board Brochure">PDF</a>
+          </div>
+        </div>
       </article>
-      <article class="product-card visible" data-category="panels" role="listitem">
+      <article class="product-card visible" data-category="panels" data-spec-id="plc-panels" role="listitem">
         <div class="product-card-image"><img src="productimages/PANELS/PLC panels.jpeg" alt="PLC Control Panels" loading="lazy"/><span class="product-card-tag">Panels</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">PLC Control Panels</h3><p class="product-card-desc">Programmable Logic Controller panels for automated pump monitoring and SCADA integration.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">PLC Control Panels</h3>
+          <p class="product-card-desc">Automated pump monitoring, dry-run protection and SCADA / RS-485 / GPRS telemetry control panels.</p>
+          <div class="product-card-specs">0.5–324 kW · RS-485 / GSM / GPRS</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/panel-board-brochure.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Panel Board Brochure">PDF</a>
+          </div>
+        </div>
       </article>
-      <article class="product-card visible" data-category="panels" role="listitem">
+      <article class="product-card visible" data-category="panels" data-spec-id="vfd-panels" role="listitem">
         <div class="product-card-image"><img src="productimages/PANELS/VFD panels.jpeg" alt="VFD Panels" loading="lazy"/><span class="product-card-tag">Panels</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">VFD Drive Panels</h3><p class="product-card-desc">Variable Frequency Drive panels for energy-efficient speed control of pump and motor systems.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">VFD Drive Panels</h3>
+          <p class="product-card-desc">Variable Frequency Drive panels for energy-efficient speed control, soft start and constant pressure.</p>
+          <div class="product-card-specs">0–400 Hz Output · IP54/IP65 · 3PH</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/panel-board-brochure.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Panel Board Brochure">PDF</a>
+          </div>
+        </div>
       </article>
       <!-- PIPES & CABLES -->
       <article class="product-card visible" data-category="pipes" role="listitem">
         <div class="product-card-image"><img src="productimages/PIPES/HDPE pipes.jpeg" alt="HDPE Pipes" loading="lazy"/><span class="product-card-tag">Pipes</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">HDPE Pipes</h3><p class="product-card-desc">High-Density Polyethylene pipes for water mains, irrigation and industrial fluid transport.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">HDPE Pipes</h3><p class="product-card-desc">High-Density Polyethylene pipes for water mains, irrigation and industrial fluid transport.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <article class="product-card visible" data-category="pipes" role="listitem">
         <div class="product-card-image"><img src="productimages/PIPES/PVC Pipes.jpeg" alt="PVC Pipes" loading="lazy"/><span class="product-card-tag">Pipes</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">PVC &amp; CPVC Pipes</h3><p class="product-card-desc">Schedule 40 &amp; 80 PVC and CPVC pipes and fittings for pressure and drainage systems.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">PVC &amp; CPVC Pipes</h3><p class="product-card-desc">Schedule 40 &amp; 80 PVC and CPVC pipes and fittings for pressure and drainage systems.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
-      <article class="product-card visible" data-category="pipes" role="listitem">
+      <article class="product-card visible" data-category="pipes" data-spec-id="submersible-cables" role="listitem">
         <div class="product-card-image"><img src="productimages/CABLES/Submersible cables.jpeg" alt="Submersible Cables" loading="lazy"/><span class="product-card-tag">Cables</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Submersible Cables</h3><p class="product-card-desc">Flat and round submersible motor cables rated for continuous underwater operation.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Submersible Cables</h3>
+          <p class="product-card-desc">3-core &amp; 4-core EPR/PVC flat and round submersible cables sized for 50/60 Hz deep-well drops.</p>
+          <div class="product-card-specs">1.5–150 mm² · ≤3% Voltage Drop</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/supertech-export-catalogue-5060hz-motor.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Cable Selection Charts in Catalogue">PDF</a>
+          </div>
+        </div>
       </article>
       <article class="product-card visible" data-category="pipes" role="listitem">
         <div class="product-card-image"><img src="productimages/CABLES/Industrial cables.jpeg" alt="Industrial Cables" loading="lazy"/><span class="product-card-tag">Cables</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Industrial Cables</h3><p class="product-card-desc">Armored and unarmored industrial power cables for pump stations and panel wiring.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body"><h3 class="product-card-title">Industrial Cables</h3><p class="product-card-desc">Armored and unarmored industrial power cables for pump stations and panel wiring.</p><div class="product-card-actions"><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>
       </article>
       <!-- SOLAR -->
-      <article class="product-card visible" data-category="solar" role="listitem">
+      <article class="product-card visible" data-category="solar" data-spec-id="solar-pumps" role="listitem">
         <div class="product-card-image"><img src="productimages/Solar Pumps.jpeg" alt="Solar Pumps" loading="lazy"/><span class="product-card-tag">Solar</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Solar Pumping Systems</h3><p class="product-card-desc">Off-grid solar-powered pump solutions ideal for remote agriculture and water supply.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Solar Pumping Systems</h3>
+          <p class="product-card-desc">KE100-PV MPPT AC/DC hybrid solar pump controllers with boost module &amp; GPRS app monitoring.</p>
+          <div class="product-card-specs">3–60 HP · 99% MPPT · IP54/IP65</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/solar-pump-solutions.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download KE100-PV Solar Brochure">PDF</a>
+          </div>
+        </div>
       </article>
-      <article class="product-card visible" data-category="solar" role="listitem">
+      <article class="product-card visible" data-category="solar" data-spec-id="solar-pv" role="listitem">
         <div class="product-card-image"><img src="productimages/SOLAR/Solar PV panels.jpeg" alt="Solar PV Panels" loading="lazy"/><span class="product-card-tag">Solar</span></div>
-        <div class="product-card-body"><h3 class="product-card-title">Solar PV Panels</h3><p class="product-card-desc">High-efficiency photovoltaic panels paired with our solar pump drive controllers.</p><span class="product-card-cta">Enquire Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Solar PV Panels (570–600 Wp)</h3>
+          <p class="product-card-desc">Cosmic COS-TOP 144 half-cut N-type TOPCon dual-glass bifacial modules up to 23.3% efficiency.</p>
+          <div class="product-card-specs">1500 VDC · IP68 · 30-Yr Warranty</div>
+          <div class="product-card-actions">
+            <span class="product-card-cta">View Specs <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <a href="datasheets/cosmic-topcon-solar-pv-570-600wp.pdf" class="product-card-pdf" target="_blank" rel="noopener" title="Download Solar PV Datasheet">PDF</a>
+          </div>
+        </div>
       </article>
     </div>
     <div style="text-align:center;margin-top:40px;">
       <a href="#contact" class="btn btn-navy" id="products-quote-btn">Can't Find Your Product? Contact Us <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOGUES & DATASHEETS -->
+<section class="catalogues-section" id="catalogues" aria-labelledby="catalogues-title">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Technical Library</span>
+      <h2 class="section-title" id="catalogues-title">Product Catalogues &amp; Datasheets</h2>
+      <p class="section-subtitle">Download engineering brochures, dimensional tables, exploded parts diagrams, and cable sizing charts directly in PDF format.</p>
+    </div>
+    <div class="catalogues-grid">
+      <article class="catalogue-card reveal">
+        <div class="catalogue-card-top">
+          <span class="catalogue-badge">Motors &amp; Parts</span>
+          <span class="catalogue-meta">34 Pages &middot; PDF</span>
+        </div>
+        <h3 class="catalogue-title">Submersible Motors 50/60 Hz Export Catalogue</h3>
+        <p class="catalogue-desc">Complete technical data, exploded parts drawings, and cable selection charts for 3&quot; to 10&quot; oil &amp; water-lubricated rewindable motors.</p>
+        <div class="catalogue-highlights">0.25–150 kW &middot; IP68 &middot; SS304/SS431 &middot; NEMA Coupling</div>
+        <div class="catalogue-actions">
+          <a href="datasheets/supertech-export-catalogue-5060hz-motor.pdf" class="catalogue-btn-dl" target="_blank" rel="noopener">Download PDF</a>
+          <button type="button" class="catalogue-btn-spec" data-open-spec="submersible-motors">Quick Specs</button>
+        </div>
+      </article>
+
+      <article class="catalogue-card reveal">
+        <div class="catalogue-card-top">
+          <span class="catalogue-badge">Control Panels</span>
+          <span class="catalogue-meta">12 Pages &middot; PDF</span>
+        </div>
+        <h3 class="catalogue-title">Electrical Panel Board &amp; Starter Brochure</h3>
+        <p class="catalogue-desc">Specifications for DOL, Star-Delta, Auto-Transformer (ATS), LT Feeder Pillar, Submersible &amp; Solar Pump Control Panels.</p>
+        <div class="catalogue-highlights">0.5–445 kW &middot; IP42–IP66 &middot; Schneider / ABB / Siemens</div>
+        <div class="catalogue-actions">
+          <a href="datasheets/panel-board-brochure.pdf" class="catalogue-btn-dl" target="_blank" rel="noopener">Download PDF</a>
+          <button type="button" class="catalogue-btn-spec" data-open-spec="mcc-panels">Quick Specs</button>
+        </div>
+      </article>
+
+      <article class="catalogue-card reveal">
+        <div class="catalogue-card-top">
+          <span class="catalogue-badge">Solar Solutions</span>
+          <span class="catalogue-meta">13 Pages &middot; PDF</span>
+        </div>
+        <h3 class="catalogue-title">KE100-PV Solar Pump Solutions Catalogue</h3>
+        <p class="catalogue-desc">Hybrid AC/PV MPPT solar pumping drives with PP100-3R2-PV boost module wiring, auto-switch diagrams, and GPRS app telemetry.</p>
+        <div class="catalogue-highlights">99% MPPT &middot; IP20/IP54 &middot; 1PH 220V &amp; 3PH 380V</div>
+        <div class="catalogue-actions">
+          <a href="datasheets/solar-pump-solutions.pdf" class="catalogue-btn-dl" target="_blank" rel="noopener">Download PDF</a>
+          <button type="button" class="catalogue-btn-spec" data-open-spec="solar-pumps">Quick Specs</button>
+        </div>
+      </article>
+
+      <article class="catalogue-card reveal">
+        <div class="catalogue-card-top">
+          <span class="catalogue-badge">Solar Controllers</span>
+          <span class="catalogue-meta">7 Pages &middot; PDF</span>
+        </div>
+        <h3 class="catalogue-title">AC &amp; DC Solar Pump Controller Brochure</h3>
+        <p class="catalogue-desc">MPPT solar submersible pump controller ratings from 3 HP to 60 HP with dry-run, phase-loss, and tank-level auto-stop protection.</p>
+        <div class="catalogue-highlights">3–60 HP (2.2–45 kW) &middot; 300–750 V MPPT &middot; 800 V Max DC</div>
+        <div class="catalogue-actions">
+          <a href="datasheets/solar-brochure.pdf" class="catalogue-btn-dl" target="_blank" rel="noopener">Download PDF</a>
+          <button type="button" class="catalogue-btn-spec" data-open-spec="solar-pumps">Quick Specs</button>
+        </div>
+      </article>
+
+      <article class="catalogue-card reveal">
+        <div class="catalogue-card-top">
+          <span class="catalogue-badge">Solar PV</span>
+          <span class="catalogue-meta">2 Pages &middot; PDF</span>
+        </div>
+        <h3 class="catalogue-title">Cosmic COS-TOP 570–600 Wp Solar PV Datasheet</h3>
+        <p class="catalogue-desc">STC electrical curves, bifacial rear-side power gain tables, mechanical dimensions, and 30-year warranty for N-type TOPCon modules.</p>
+        <div class="catalogue-highlights">144 Half-Cut &middot; Up to 23.3% Eff. &middot; 1500 VDC &middot; IP68</div>
+        <div class="catalogue-actions">
+          <a href="datasheets/cosmic-topcon-solar-pv-570-600wp.pdf" class="catalogue-btn-dl" target="_blank" rel="noopener">Download PDF</a>
+          <button type="button" class="catalogue-btn-spec" data-open-spec="solar-pv">Quick Specs</button>
+        </div>
+      </article>
+
+      <article class="catalogue-card reveal">
+        <div class="catalogue-card-top">
+          <span class="catalogue-badge">Valves</span>
+          <span class="catalogue-meta">8 Pages &middot; PDF</span>
+        </div>
+        <h3 class="catalogue-title">LBV Series Ball Valves Datasheet</h3>
+        <p class="catalogue-desc">2-piece &amp; 3-piece floating ball valve dimensions, torque tables, P-T curves, and ordering key for CI, WCB, CF8 &amp; CF8M bodies.</p>
+        <div class="catalogue-highlights">Class #150/#300/#800 &middot; DN15–DN200 &middot; ISO 17292 / API 598</div>
+        <div class="catalogue-actions">
+          <a href="datasheets/ball-valves.pdf" class="catalogue-btn-dl" target="_blank" rel="noopener">Download PDF</a>
+          <button type="button" class="catalogue-btn-spec" data-open-spec="ball-valves">Quick Specs</button>
+        </div>
+      </article>
+
+      <article class="catalogue-card reveal">
+        <div class="catalogue-card-top">
+          <span class="catalogue-badge">Valves</span>
+          <span class="catalogue-meta">4 Pages &middot; PDF</span>
+        </div>
+        <h3 class="catalogue-title">LBF Series Butterfly Valves Datasheet</h3>
+        <p class="catalogue-desc">Wafer-type butterfly valve dimensional drawings, actuator flange mounting (ISO 5211), pressure tests, and type key.</p>
+        <div class="catalogue-highlights">PN10 / PN16 &middot; DN40–DN300 &middot; EPDM/Nitrile/Viton &middot; 110°C</div>
+        <div class="catalogue-actions">
+          <a href="datasheets/butterfly-valve.pdf" class="catalogue-btn-dl" target="_blank" rel="noopener">Download PDF</a>
+          <button type="button" class="catalogue-btn-spec" data-open-spec="butterfly-valves">Quick Specs</button>
+        </div>
+      </article>
+
+      <article class="catalogue-card reveal">
+        <div class="catalogue-card-top">
+          <span class="catalogue-badge">Valves</span>
+          <span class="catalogue-meta">8 Pages &middot; PDF</span>
+        </div>
+        <h3 class="catalogue-title">Gate, Globe &amp; Swing Check (GGC) Datasheet</h3>
+        <p class="catalogue-desc">Class #150 metal-seated LGT Gate, LGL Globe &amp; LCV Swing Check valve bill of materials, trim options, and dimensions.</p>
+        <div class="catalogue-highlights">2&quot;–12&quot; (DN50–DN300) &middot; API 600/623/6D &middot; WCB / CF8 / CF8M</div>
+        <div class="catalogue-actions">
+          <a href="datasheets/gate-valve.pdf" class="catalogue-btn-dl" target="_blank" rel="noopener">Download PDF</a>
+          <button type="button" class="catalogue-btn-spec" data-open-spec="gate-valves">Quick Specs</button>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -401,7 +667,7 @@
         <p class="section-subtitle" style="margin-bottom:36px;">Contact our engineering team for quotes, technical advice, product availability and bulk pricing across the GCC.</p>
         <div class="contact-card">
           <div class="contact-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-          <div><div class="contact-card-title">Head Office &mdash; UAE</div><div class="contact-card-value">Plot No. 1497, Sharjah New Industrial Area,<br/>Al-Dhaid, Sharjah &mdash; U.A.E.</div></div>
+          <div><div class="contact-card-title">Head Office &mdash; UAE</div><div class="contact-card-value"><a href="https://maps.app.goo.gl/8EVT8bf4C3oFAyiT6" target="_blank" rel="noopener">Plot No. 1497, Sharjah New Industrial Area,<br/>Al-Dhaid, Sharjah &mdash; U.A.E.</a></div></div>
         </div>
         <div class="contact-card">
           <div class="contact-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.66A2 2 0 012 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div>
@@ -437,7 +703,7 @@
             <div class="form-group"><label for="product">Product Category *</label>
               <select id="product" name="product" required>
                 <option value="" disabled selected>Select a category...</option>
-                <option>Industrial Pumps</option><option>Submersible Pumps</option><option>Fire Fighting Pumps</option>
+                <option>Industrial Pumps</option><option>Submersible Pumps</option><option>Submersible Motors &amp; Spare Parts</option><option>Fire Fighting Pumps</option>
                 <option>Pressure Booster Pumps</option><option>Solar Pumping Systems</option>
                 <option>Valves &amp; Fittings</option><option>Control Panels (MCC/PLC/VFD)</option>
                 <option>Pipes &amp; Fittings</option><option>Cables</option><option>OEM Spare Parts</option><option>Other</option>
@@ -472,7 +738,7 @@
       <h2>Sharjah Industrial Hub &mdash; UAE</h2>
       <div class="location-detail">
         <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        <div class="location-detail-text"><strong>Head Office</strong><span>Plot No. 1497, Sharjah New Industrial Area,<br/>Al-Dhaid, Sharjah &mdash; U.A.E.</span></div>
+        <div class="location-detail-text"><strong>Head Office</strong><span><a href="https://maps.app.goo.gl/8EVT8bf4C3oFAyiT6" target="_blank" rel="noopener">Plot No. 1497, Sharjah New Industrial Area,<br/>Al-Dhaid, Sharjah &mdash; U.A.E.</a></span></div>
       </div>
       <div class="location-detail">
         <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.66A2 2 0 012 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
@@ -482,13 +748,19 @@
         <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         <div class="location-detail-text"><strong>Email</strong><span><a href="mailto:supertechkaizen@gmail.com">supertechkaizen@gmail.com</a></span></div>
       </div>
-      <a href="https://wa.me/971564522285?text=Hello%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20enquire." class="btn btn-primary" style="margin-top:16px" target="_blank" rel="noopener" id="location-wa-btn">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        WhatsApp Us Now
-      </a>
+      <div class="location-actions">
+        <a href="https://wa.me/971564522285?text=Hello%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20enquire." class="btn btn-primary" target="_blank" rel="noopener" id="location-wa-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Us Now
+        </a>
+        <a href="https://maps.app.goo.gl/8EVT8bf4C3oFAyiT6" class="btn btn-secondary" target="_blank" rel="noopener" id="location-directions-btn">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Get Directions
+        </a>
+      </div>
     </div>
     <div class="location-map">
-      <iframe title="Supertech Kaizen Location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.19!2d55.793!3d25.318!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ef5f42da96f7d79%3A0x4f82d5a6b53c2e8!2sSharjah%20New%20Industrial%20Area%2C%20Sharjah%20-%20UAE!5e0!3m2!1sen!2sae!4v1695600000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe title="Supertech Kaizen Location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.0!2d55.95166!3d25.200263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ef5a500656ac571%3A0xd5b5a71a06c5612c!2sSUPERTECH%20KAIZEN%20PUMPS%20AND%20SPARE%20PARTS%20TRADING%20LLC!5e0!3m2!1sen!2sae!4v1733060000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>
@@ -518,8 +790,9 @@
           <div class="footer-col-title">Quick Links</div>
           <ul class="footer-links">
             <li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li>
-            <li><a href="#products">Products</a></li><li><a href="#brands">Our Brands</a></li>
-            <li><a href="#why">Why Choose Us</a></li><li><a href="#contact">Contact Us</a></li>
+            <li><a href="#products">Products</a></li><li><a href="#catalogues">Catalogues</a></li>
+            <li><a href="#brands">Our Brands</a></li><li><a href="#why">Why Choose Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
           </ul>
         </div>
         <div>
@@ -533,7 +806,7 @@
         </div>
         <div>
           <div class="footer-col-title">Contact</div>
-          <div class="footer-contact-item"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Plot 1497, Sharjah New Industrial Area, Al-Dhaid, Sharjah &mdash; UAE</div>
+          <div class="footer-contact-item"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><a href="https://maps.app.goo.gl/8EVT8bf4C3oFAyiT6" target="_blank" rel="noopener">Plot 1497, Sharjah New Industrial Area, Al-Dhaid, Sharjah &mdash; UAE</a></div>
           <div class="footer-contact-item"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.66A2 2 0 012 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span><a href="tel:+971564522285">+971 56 452 2285</a><br/><a href="tel:+971502418221">+971 50 241 8221</a><br/><a href="tel:+971564526292">+971 56 452 6292</a></span></div>
           <div class="footer-contact-item"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:supertechkaizen@gmail.com">supertechkaizen@gmail.com</a></div>
         </div>
@@ -563,97 +836,37 @@
   <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
 </button>
 
-<script>
-// Navbar scroll
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 60);
-  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
-  // Active nav
-  const sections = ['home','about','products','why','brands','contact'];
-  let cur = 'home';
-  sections.forEach(id => { const el=document.getElementById(id); if(el && window.scrollY >= el.offsetTop-120) cur=id; });
-  document.querySelectorAll('.nav-links a').forEach(a => a.classList.toggle('active', a.getAttribute('href')==='#'+cur));
-}, {passive:true});
+<!-- PRODUCT SPEC & DRAWING MODAL -->
+<div class="spec-modal-backdrop" id="spec-modal" role="dialog" aria-modal="true" aria-labelledby="spec-modal-title" aria-hidden="true">
+  <div class="spec-modal">
+    <button type="button" class="spec-modal-close" id="spec-modal-close" aria-label="Close specifications modal">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="spec-modal-grid">
+      <div class="spec-modal-media" id="spec-modal-media">
+        <img id="spec-modal-img" src="" alt="" />
+        <button type="button" class="spec-modal-toggle" id="spec-modal-toggle-drawing">View Technical Drawing</button>
+      </div>
+      <div class="spec-modal-body">
+        <span class="spec-modal-category" id="spec-modal-category"></span>
+        <h3 class="spec-modal-title" id="spec-modal-title"></h3>
+        <p class="spec-modal-summary" id="spec-modal-summary"></p>
+        <table class="spec-table">
+          <tbody id="spec-modal-table-body"></tbody>
+        </table>
+        <ul class="spec-modal-highlights" id="spec-modal-highlights"></ul>
+        <div class="spec-modal-actions">
+          <button type="button" class="btn btn-primary" id="spec-modal-quote">Request a Quote</button>
+          <a href="#" class="btn btn-outline-navy" id="spec-modal-pdf" target="_blank" rel="noopener">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Download Datasheet</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
-// Hero BG
-window.addEventListener('load', () => document.getElementById('hero-bg').classList.add('loaded'));
-
-// Mobile menu
-const hamburger = document.getElementById('hamburger');
-const mobileNav = document.getElementById('mobile-nav');
-function toggleMenu(open) {
-  hamburger.classList.toggle('open', open);
-  mobileNav.classList.toggle('open', open);
-  hamburger.setAttribute('aria-expanded', String(open));
-  document.body.style.overflow = open ? 'hidden' : '';
-}
-hamburger.addEventListener('click', () => toggleMenu(!mobileNav.classList.contains('open')));
-mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggleMenu(false)));
-
-// Product tabs
-const tabs = document.querySelectorAll('.product-tab');
-const cards = document.querySelectorAll('.product-card');
-tabs.forEach(tab => {
-  tab.addEventListener('click', () => {
-    const f = tab.dataset.filter;
-    tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
-    tab.classList.add('active'); tab.setAttribute('aria-selected','true');
-    let d = 0;
-    cards.forEach(card => {
-      const match = f==='all' || card.dataset.category===f;
-      if (match) { card.style.display=''; card.classList.remove('visible'); setTimeout(() => card.classList.add('visible'), d); d+=40; }
-      else { card.classList.remove('visible'); setTimeout(() => card.style.display='none', 300); }
-    });
-  });
-});
-
-// Scroll top
-document.getElementById('scrollTopBtn').addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
-
-// Intersection observer - reveal
-const ro = new IntersectionObserver(entries => {
-  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('revealed'); ro.unobserve(e.target); }});
-}, {threshold:0.12,rootMargin:'0px 0px -60px 0px'});
-document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el => ro.observe(el));
-
-// Counter
-const co = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (!e.isIntersecting) return;
-    const el = e.target, target = parseInt(el.dataset.count);
-    if (!target) return;
-    const suffix = el.querySelector('.accent')?.outerHTML || '';
-    const dur = 1600, start = performance.now();
-    function tick(now) {
-      const p = Math.min((now-start)/dur,1), ease = 1-Math.pow(1-p,3);
-      el.innerHTML = Math.floor(ease*target)+suffix;
-      if(p<1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-    co.unobserve(el);
-  });
-},{threshold:0.5});
-document.querySelectorAll('[data-count]').forEach(el => co.observe(el));
-
-// Form
-function handleFormSubmit(e) {
-  e.preventDefault();
-  const btn = document.getElementById('submit-quote-btn');
-  btn.disabled = true; btn.textContent = 'Sending...';
-  setTimeout(() => {
-    document.getElementById('quote-form').style.display='none';
-    document.getElementById('form-success').style.display='block';
-  }, 1200);
-}
-
-// Smooth scroll
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const id = a.getAttribute('href').slice(1), target = document.getElementById(id);
-    if (target) { e.preventDefault(); window.scrollTo({top: target.getBoundingClientRect().top+window.scrollY-80, behavior:'smooth'}); }
-  });
-});
-</script>
+<script src="app.js"></script>
 </body>
 </html>
