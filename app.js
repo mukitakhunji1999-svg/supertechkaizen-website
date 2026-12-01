@@ -70,16 +70,16 @@ const PRODUCT_SPECS = {
     ]
   },
   'ball-valves': {
-    title: 'LBV Series Ball Valves (2-Pc & 3-Pc)',
+    title: 'SKBV Series Ball Valves (2-Pc & 3-Pc)',
     category: 'Valves & Fittings',
     quoteCategory: 'Valves & Fittings',
     image: 'productimages/Valves/Ball Valves.jpeg',
     drawing: 'productimages/drawings/ball-valve.png',
     pdf: 'datasheets/ball-valves.pdf',
-    pdfLabel: 'LBV Ball Valves Datasheet',
+    pdfLabel: 'SKBV Ball Valves Datasheet',
     summary: 'Two-piece & three-piece floating ball valves engineered for HVAC, industrial process lines, oil & gas, and water/wastewater plants.',
     specs: [
-      ['Series & Construction', 'LBV Series · 2-Piece & 3-Piece (Full & Reduced Bore)'],
+      ['Series & Construction', 'SKBV Series · 2-Piece & 3-Piece (Full & Reduced Bore)'],
       ['Size Range', 'DN 15 – DN 200 (1/2" to 8" NPS)'],
       ['Pressure Classes', 'Class #150 (20 bar) · Class #300 (51 bar) · Class #800 (136 bar)'],
       ['Body Materials', 'Cast Iron (A126 CI) · Carbon Steel (A216 WCB) · SS (CF8 / CF8M)'],
@@ -93,16 +93,16 @@ const PRODUCT_SPECS = {
     ]
   },
   'butterfly-valves': {
-    title: 'LBF Series Butterfly Valves',
+    title: 'SKBF Series Butterfly Valves',
     category: 'Valves & Fittings',
     quoteCategory: 'Valves & Fittings',
     image: 'productimages/Valves/Butterfly valves.jpeg',
     drawing: 'productimages/drawings/butterfly-valve.png',
     pdf: 'datasheets/butterfly-valve.pdf',
-    pdfLabel: 'LBF Butterfly Valve Datasheet',
+    pdfLabel: 'SKBF Butterfly Valve Datasheet',
     summary: 'Compact wafer-type quarter-turn butterfly valves with triple stem sealing and CED corrosion-resistant coating for water utility and HVAC systems.',
     specs: [
-      ['Series & Style', 'LBF Series · Wafer Type Quarter-Turn'],
+      ['Series & Style', 'SKBF Series · Wafer Type Quarter-Turn'],
       ['Size Range', 'DN 40 – DN 300 (1½" to 12")'],
       ['Pressure Ratings', 'PN10 (10 bar max working) & PN16 (16 bar max working)'],
       ['Max Working Temp', '110°C (230°F)'],
@@ -116,16 +116,16 @@ const PRODUCT_SPECS = {
     ]
   },
   'gate-valves': {
-    title: 'LGT / LGL / LCV Gate, Globe & Check Valves',
+    title: 'SKGT / SKGL / SKCV Gate, Globe & Check Valves',
     category: 'Valves & Fittings',
     quoteCategory: 'Valves & Fittings',
     image: 'productimages/Valves/Gate Valves.jpeg',
     drawing: 'productimages/drawings/gate-valve.png',
     pdf: 'datasheets/gate-valve.pdf',
-    pdfLabel: 'GGC Valves Datasheet (LGT/LGL/LCV)',
-    summary: 'Metal-seated flanged and butt-weld Gate (LGT), Globe (LGL), and Swing Check (LCV) valves for high-temperature water, oil & gas, and petrochemical lines.',
+    pdfLabel: 'GGC Valves Datasheet (SKGT/SKGL/SKCV)',
+    summary: 'Metal-seated flanged and butt-weld Gate (SKGT), Globe (SKGL), and Swing Check (SKCV) valves for high-temperature water, oil & gas, and petrochemical lines.',
     specs: [
-      ['Series Covered', 'LGT Gate (2"–12") · LGL Globe (2"–10") · LCV Swing Check (2"–12")'],
+      ['Series Covered', 'SKGT Gate (2"–12") · SKGL Globe (2"–10") · SKCV Swing Check (2"–12")'],
       ['Pressure Rating', 'Class #150 (ASME B16.34)'],
       ['Body Materials', 'ASTM A216 WCB · A351 CF8 / CF8M (WC6, WC9, LCB/LCC on request)'],
       ['Working Temp Range', '-29°C to 425°C (WCB) · -254°C to 816°C (CF8 / CF8M)'],
@@ -224,12 +224,12 @@ const PRODUCT_SPECS = {
     ]
   },
   'solar-pv': {
-    title: 'Cosmic COS-TOP N-Type TOPCon Solar PV (570–600 Wp)',
+    title: 'Supertech Kaizen SK-TOP N-Type TOPCon Solar PV (570–600 Wp)',
     category: 'Solar Systems',
     quoteCategory: 'Solar Pumping Systems',
     image: 'productimages/SOLAR/Solar PV panels.jpeg',
-    pdf: 'datasheets/cosmic-topcon-solar-pv-570-600wp.pdf',
-    pdfLabel: 'COS-TOP 570–600 Wp Datasheet',
+    pdf: 'datasheets/topcon-solar-pv-570-600wp.pdf',
+    pdfLabel: 'SK-TOP 570–600 Wp Datasheet',
     summary: 'High-efficiency 144 half-cut N-type TOPCon dual-glass bifacial photovoltaic modules built for utility, commercial, and solar pumping arrays.',
     specs: [
       ['Power Output Range', '570 Wp – 600 Wp (Up to 780 Wp Bifacial Gain @ 30% Albedo)'],
